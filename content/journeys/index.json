@@ -34,6 +34,39 @@
       },
       "href": "journeys/kanto-6d/",
       "updatedAt": "2026-07-24T00:00:00.000Z"
+    },
+    {
+      "id": "kansai-sakura",
+      "productCode": "AS-KANSAI-07",
+      "regionId": "kansai",
+      "regionCode": "03",
+      "regionName": "关西地区",
+      "regionLatin": "KANSAI",
+      "season": "spring",
+      "seasonVariant": "春樱",
+      "travelMonths": "4月",
+      "visibility": "published",
+      "order": 10,
+      "daysCount": 7,
+      "nightsCount": 6,
+      "maxGuests": 6,
+      "title": "关西樱时\n京都·天桥立·大阪",
+      "summary": "沿着京都的樱花小径，穿过美山的茅葺屋，在天桥立看海，再到伊根湾听舟屋下的潮声。",
+      "meta": [
+        "7日6晚",
+        "6人小团"
+      ],
+      "image": {
+        "alt": "日本春樱",
+        "width": 2400,
+        "height": 1590,
+        "fallback": "images/responsive/sakura-river-v22-960.jpg",
+        "webp480": "images/responsive/sakura-river-v22-480.webp",
+        "webp960": "images/responsive/sakura-river-v22-960.webp",
+        "webp1600": "images/responsive/sakura-river-v22-1600.webp"
+      },
+      "href": "journeys/kansai-sakura/",
+      "updatedAt": "2026-12-29T08:59:53.707Z"
     }
   ]
 }

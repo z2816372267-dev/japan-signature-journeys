@@ -1,0 +1,494 @@
+{
+  "booking": {
+    "title": "关西樱时\n京都·天桥立·大阪",
+    "productGroup": "日本心旅行·关西地区",
+    "departure": "2027年4月6日（拟）",
+    "price": "待公布",
+    "currentStatus": "行程试览，暂未开放预订",
+    "travelStyle": "6人小团",
+    "maxGuests": 6
+  },
+  "card": {
+    "title": "关西樱时\n京都·天桥立·大阪",
+    "kicker": "ASUKA SIGNATURE JOURNEY · KANSAI",
+    "summary": "沿着京都的樱花小径，穿过美山的茅葺屋，在天桥立看海，再到伊根湾听舟屋下的潮声。",
+    "meta": [
+      "7日6晚",
+      "6人小团"
+    ]
+  },
+  "days": [
+    {
+      "title": "初抵京都，春夜从一池温泉开始",
+      "number": "01",
+      "route": "国内 → 关西国际机场 → 京都",
+      "story": "抵达关西国际机场，办妥入境、行李提取及海关手续后，与接机人员会合。乘专车前往京都，落脚在京都站畔。第一晚不另排景点。若抵达时间合宜，可在酒店周边散步，再以一池天然温泉，舒缓飞行与乘车的疲惫。",
+      "image": null,
+      "stops": [
+        "国内",
+        "关西国际机场",
+        "京都"
+      ],
+      "hotel": "京都京汤元·鸠屋瑞凤阁 · 第1晚",
+      "footnote": "飞鸟说｜到京都的第一晚，把时间留给自己。若还有兴致，去站前看看暮色里的京都塔，累了就早些回去泡汤。\n行程备注｜如遇航班延误，请及时联系接机人员。若早于入住时间抵达，可先向酒店寄存行李。",
+      "meals": {
+        "breakfast": "自理",
+        "lunch": "自理",
+        "dinner": "自理"
+      },
+      "distance": {
+        "value": "100–110 公里",
+        "note": ""
+      },
+      "duration": {
+        "value": "1.5–2.5 小时",
+        "note": ""
+      },
+      "activity": {
+        "value": "1–2 公里 · 轻松",
+        "note": "时间安排　抵达日不设固定游览时长，按航班及入住时间安排。"
+      },
+      "comfort": {
+        "value": "抵达休整",
+        "note": "舒适度尚未评级"
+      }
+    },
+    {
+      "title": "京都花见，从庭院到白川暮色",
+      "number": "02",
+      "route": "醍醐寺 → 哲学之道 → 圆山公园 → 祇园白川",
+      "story": "先到醍醐寺。院墙将花枝衬得分明，深色屋檐又为浅淡的春樱勾出轮廓。午餐后沿哲学之道由北向南，途中留有茶歇时间。从圆山公园转入祇园，视野渐渐收窄。沿街木格窗透出的暖光映在白川里，为这一日的花见收尾。",
+      "image": null,
+      "stops": [
+        "醍醐寺",
+        "哲学之道",
+        "圆山公园",
+        "祇园白川"
+      ],
+      "hotel": "京都京汤元·鸠屋瑞凤阁 · 第2晚",
+      "footnote": "飞鸟说｜沿哲学之道慢慢走，给同行的人留一点拍照的时间，也给身后经过的人让出一条小路。\n行程备注｜沿疏水的小径有些路段较窄，拍照时请为行人留出通道。花况与夜间亮灯以当季实际情况为准。",
+      "meals": {
+        "breakfast": "酒店早餐",
+        "lunch": "自理",
+        "dinner": "自理"
+      },
+      "distance": {
+        "value": "35–50 公里",
+        "note": ""
+      },
+      "duration": {
+        "value": "1.5–2.5 小时",
+        "note": ""
+      },
+      "activity": {
+        "value": "5–7 公里 · 适中",
+        "note": "建议停留 醍醐寺 90–120 分钟 · 哲学之道 60–90 分钟 · 圆山公园 40–50 分钟 · 祇园白川 40–50 分钟"
+      },
+      "comfort": {
+        "value": "京都慢行",
+        "note": "舒适度尚未评级"
+      }
+    },
+    {
+      "title": "越过美山的茅顶，去看河流入海",
+      "number": "03",
+      "route": "京都 → 美山 → 西舞鹤 → 丹后铁道 → 天桥立南岸 → 宫津",
+      "story": "美山的屋舍依着山势展开。沿村路走过层层茅顶，再去西舞鹤享用午餐。计划搭乘青松号，越过由良川河口，前往天桥立。行李随车先行，司机在天桥立站接应。经智恩寺、回旋桥走到松林入口，晚间入住宫津美居，在酒店享用晚餐。",
+      "image": null,
+      "stops": [
+        "京都",
+        "美山",
+        "西舞鹤",
+        "丹后铁道",
+        "天桥立南岸",
+        "宫津"
+      ],
+      "hotel": "京都宫津美居 SPA 度假村 · 一泊二食",
+      "footnote": "飞鸟说｜青松号过桥时，不妨放下相机，和身边的人一起看河水慢慢汇入海中。\n行程备注｜乘车前请确认会合地点，贵重物品随身携带。青松号为自由席，若调换车型则乘同线普通列车，班次不衔接时改乘专车。",
+      "meals": {
+        "breakfast": "酒店早餐",
+        "lunch": "自理",
+        "dinner": "宫津美居酒店晚餐"
+      },
+      "distance": {
+        "value": "190–230 公里",
+        "note": ""
+      },
+      "duration": {
+        "value": "4–5 小时，另计列车",
+        "note": ""
+      },
+      "activity": {
+        "value": "3–5 公里 · 适中",
+        "note": "建议停留 美山 75 分钟 · 丹后铁道约 40 分钟 · 智恩寺 30 分钟 · 回旋桥 15 分钟 · 松林入口 25 分钟"
+      },
+      "comfort": {
+        "value": "山海转场",
+        "note": "舒适度尚未评级"
+      }
+    },
+    {
+      "title": "从山上望天桥立，从海上看伊根",
+      "number": "04",
+      "route": "宫津 → 伞松公园 → 伊根湾游船 → 伊根舟屋 → 大阪",
+      "story": "乘缆车登临伞松公园。昨日身旁的一株株松树，此刻连成一道青翠的长洲。沿海北上，在日出码头换乘游船。舟屋顺着海岸的弧线铺开。午餐后沿街巷散步，若 INE CAFE 恰有空位，可自费小坐。随后返回大阪，晚间自由活动。",
+      "image": null,
+      "stops": [
+        "宫津",
+        "伞松公园",
+        "伊根湾游船",
+        "伊根舟屋",
+        "大阪"
+      ],
+      "hotel": "大阪御堂筋皇家公园标志酒店 · 第1晚",
+      "footnote": "飞鸟说｜伊根的美，藏在渔民世代延续的生活里。沿着海湾散步时，请为舟屋里的主人留一份安静。海风偶尔微凉，也请记得为身边的人多备一件外套。\n行程备注｜舟屋仍是居民的家，请沿公共道路参观。缆车及游船视天气运营，游船停航时改为岸上游览。",
+      "meals": {
+        "breakfast": "酒店早餐",
+        "lunch": "自理",
+        "dinner": "自理"
+      },
+      "distance": {
+        "value": "230–270 公里",
+        "note": ""
+      },
+      "duration": {
+        "value": "4–5 小时，另计游船",
+        "note": ""
+      },
+      "activity": {
+        "value": "2–4 公里 · 轻松至适中",
+        "note": "建议停留 伞松公园约 60 分钟 · 伊根湾游船约 25 分钟 · 舟屋街区 60–90 分钟 · 伊根合计约 3 小时，含午餐"
+      },
+      "comfort": {
+        "value": "沿海长途",
+        "note": "舒适度尚未评级"
+      }
+    },
+    {
+      "title": "从世博旧址的花径，到箕面山的朱门",
+      "number": "05",
+      "route": "万博纪念公园 → 胜尾寺 → 大阪日式烤肉晚餐",
+      "story": "沿万博纪念公园的樱花步道走向草地。回望花树上方的太阳之塔，在开阔处与亲友并肩散步，或在树下稍歇。再往箕面山中，开阔的草地换成拾级而上的庭园小径。胜尾寺的山门、垂樱与石阶旁的红达摩，为春天添了一抹朱色。回到市区共进烤肉晚餐。",
+      "image": null,
+      "stops": [
+        "万博纪念公园",
+        "胜尾寺",
+        "大阪日式烤肉晚餐"
+      ],
+      "hotel": "大阪御堂筋皇家公园标志酒店 · 第2晚",
+      "footnote": "飞鸟说｜走到胜尾寺的石阶前，回头等一等同行的人。山里的春天，慢一点看也很好。\n行程备注｜园内和寺院均有坡道与台阶，建议穿防滑平底鞋。山寺中请勿移动他人奉纳的达摩。",
+      "meals": {
+        "breakfast": "酒店早餐",
+        "lunch": "自理",
+        "dinner": "大阪烤肉套餐（每人 6,000 日元）"
+      },
+      "distance": {
+        "value": "65–90 公里",
+        "note": ""
+      },
+      "duration": {
+        "value": "2–3 小时",
+        "note": ""
+      },
+      "activity": {
+        "value": "4–6 公里 · 有坡道与台阶",
+        "note": "建议停留 万博纪念公园 90–120 分钟 · 胜尾寺 75–90 分钟 · 日式烤肉晚餐约 90 分钟"
+      },
+      "comfort": {
+        "value": "山寺漫步",
+        "note": "舒适度尚未评级"
+      }
+    },
+    {
+      "title": "大阪，留一日随兴而行",
+      "number": "06",
+      "route": "全天自由活动 · 以下三条散步路线可任选其一",
+      "story": "喜欢老建筑，可从淀屋桥沿河走到中央公会堂，穿过中之岛公园，在北滨临窗喝杯咖啡。若偏爱街市，便从心斋桥经道顿堀走向难波。若惦记着给家人带一份礼物，也可前往大阪站，在大丸梅田店与阪急百货梅田总店的食品层里，挑一盒春日点心。",
+      "image": null,
+      "stops": [
+        "全天自由活动 · 以下三条散步路线可任选其一"
+      ],
+      "hotel": "大阪御堂筋皇家公园标志酒店 · 第3晚",
+      "footnote": "飞鸟说｜三条散步路线，选一条喜欢的就好。若在北滨找到一扇临河的窗，也可以把整个下午留在那里。\n行程备注｜今日没有团队用车，也不设集合时间。出门前请保存酒店地址与联系方式，交通、门票及午晚餐自理。",
+      "meals": {
+        "breakfast": "酒店早餐",
+        "lunch": "自理",
+        "dinner": "自理"
+      },
+      "distance": {
+        "value": "自由活动，交通自行安排",
+        "note": ""
+      },
+      "duration": {
+        "value": "自行安排",
+        "note": ""
+      },
+      "activity": {
+        "value": "根据所选路线调整",
+        "note": "建议停留 中之岛与北滨 2–3 小时 · 心斋桥至难波 3–4 小时 · 梅田购物约 3 小时 · 时长含休息。"
+      },
+      "comfort": {
+        "value": "自由安排",
+        "note": "舒适度尚未评级"
+      }
+    },
+    {
+      "title": "告别大阪，带一段春光归家",
+      "number": "07",
+      "route": "大阪 → 关西国际机场 → 国内",
+      "story": "酒店早餐后办理退房。若航班时间宽裕，可在酒店附近再走一程。三晚之间，初到时尚陌生的街角，如今已认得归路。按约定时间集合，乘专车前往关西国际机场，预留值机、行李托运与出境时间。早班机可能直接送机，早餐方式依酒店安排。",
+      "image": null,
+      "stops": [
+        "大阪",
+        "关西国际机场",
+        "国内"
+      ],
+      "hotel": "返程 关西国际机场送机，当晚无住宿",
+      "footnote": "飞鸟说｜回程前，挑一张这几天最喜欢的合照，发给和你一起走过这段路的人。\n行程备注｜离店前请检查保险箱、充电插座及衣柜。护照、常用药和贵重物品请随身携带，留意航站楼及集合地点。",
+      "meals": {
+        "breakfast": "按航班及酒店安排",
+        "lunch": "自理",
+        "dinner": "自理"
+      },
+      "distance": {
+        "value": "45–60 公里",
+        "note": ""
+      },
+      "duration": {
+        "value": "1–1.5 小时",
+        "note": ""
+      },
+      "activity": {
+        "value": "依机场动线而定",
+        "note": "时间安排　送机前自由活动视航班而定，不另设固定停留时间。"
+      },
+      "comfort": {
+        "value": "离境送机",
+        "note": "舒适度尚未评级"
+      }
+    }
+  ],
+  "hero": {
+    "title": "关西樱时\n京都·天桥立·大阪",
+    "copy": "沿着京都的樱花小径，穿过美山的茅葺屋，在天桥立看海，再到伊根湾听舟屋下的潮声。",
+    "kicker": "ASUKA SIGNATURE JOURNEY · KANSAI",
+    "image": {
+      "alt": "日本春樱",
+      "width": 2400,
+      "height": 1590,
+      "fallback": "images/responsive/sakura-river-v22-960.jpg",
+      "webp480": "images/responsive/sakura-river-v22-480.webp",
+      "webp960": "images/responsive/sakura-river-v22-960.webp",
+      "webp1600": "images/responsive/sakura-river-v22-1600.webp"
+    },
+    "breadcrumb": [
+      "日本心旅行",
+      "关西地区",
+      "关西樱时"
+    ],
+    "tags": [
+      "关西地区",
+      "7日6晚",
+      "6人小团",
+      "春季赏樱"
+    ],
+    "status": "春季行程试览 · 团期及价格待确认"
+  },
+  "highlights": {
+    "title": "关西的四段春光",
+    "copy": "从寺院的花影，到海边的村落。",
+    "items": [
+      {
+        "eyebrow": "01 · KANSAI",
+        "image": {
+          "alt": "日本春樱",
+          "width": 2400,
+          "height": 1590,
+          "fallback": "images/responsive/sakura-river-v22-960.jpg",
+          "webp480": "images/responsive/sakura-river-v22-480.webp",
+          "webp960": "images/responsive/sakura-river-v22-960.webp",
+          "webp1600": "images/responsive/sakura-river-v22-1600.webp"
+        },
+        "title": "京都花见，从庭院到白川暮色"
+      },
+      {
+        "eyebrow": "02 · KANSAI",
+        "image": {
+          "alt": "日本传统街町",
+          "width": 2400,
+          "height": 1590,
+          "fallback": "images/responsive/japan-traditional-street-v22-960.jpg",
+          "webp480": "images/responsive/japan-traditional-street-v22-480.webp",
+          "webp960": "images/responsive/japan-traditional-street-v22-960.webp",
+          "webp1600": "images/responsive/japan-traditional-street-v22-1600.webp"
+        },
+        "title": "越过美山的茅顶，去看河流入海"
+      },
+      {
+        "eyebrow": "03 · KANSAI",
+        "image": {
+          "alt": "京都街巷与古塔",
+          "width": 2400,
+          "height": 1590,
+          "fallback": "images/responsive/kyoto-pagoda-v22-960.jpg",
+          "webp480": "images/responsive/kyoto-pagoda-v22-480.webp",
+          "webp960": "images/responsive/kyoto-pagoda-v22-960.webp",
+          "webp1600": "images/responsive/kyoto-pagoda-v22-1600.webp"
+        },
+        "title": "从山上望天桥立，从海上看伊根"
+      },
+      {
+        "eyebrow": "04 · KANSAI",
+        "image": {
+          "alt": "夜色中的灯笼",
+          "width": 2400,
+          "height": 1590,
+          "fallback": "images/responsive/japan-lanterns-v22-960.jpg",
+          "webp480": "images/responsive/japan-lanterns-v22-480.webp",
+          "webp960": "images/responsive/japan-lanterns-v22-960.webp",
+          "webp1600": "images/responsive/japan-lanterns-v22-1600.webp"
+        },
+        "title": "从世博旧址的花径，到箕面山的朱门"
+      }
+    ]
+  },
+  "id": "kansai-sakura",
+  "management": {
+    "regionCode": "03",
+    "regionName": "关西地区",
+    "regionLatin": "KANSAI",
+    "season": "spring",
+    "seasonVariant": "春樱",
+    "travelMonths": "4月",
+    "visibility": "published",
+    "order": 10,
+    "nights": 6
+  },
+  "map": {
+    "mode": "summary",
+    "title": "循山入海，七日关西",
+    "alt": "关西樱时路线图",
+    "caption": "以上为逐日路线示意，交通安排以出发前确认为准。",
+    "copy": "京都 · 美山 · 天桥立 · 伊根 · 大阪",
+    "days": [
+      {
+        "number": "01",
+        "title": "初抵京都，春夜从一池温泉开始",
+        "route": "国内 → 关西国际机场 → 京都"
+      },
+      {
+        "number": "02",
+        "title": "京都花见，从庭院到白川暮色",
+        "route": "醍醐寺 → 哲学之道 → 圆山公园 → 祇园白川"
+      },
+      {
+        "number": "03",
+        "title": "越过美山的茅顶，去看河流入海",
+        "route": "京都 → 美山 → 西舞鹤 → 丹后铁道 → 天桥立南岸 → 宫津"
+      },
+      {
+        "number": "04",
+        "title": "从山上望天桥立，从海上看伊根",
+        "route": "宫津 → 伞松公园 → 伊根湾游船 → 伊根舟屋 → 大阪"
+      },
+      {
+        "number": "05",
+        "title": "从世博旧址的花径，到箕面山的朱门",
+        "route": "万博纪念公园 → 胜尾寺 → 大阪日式烤肉晚餐"
+      },
+      {
+        "number": "06",
+        "title": "大阪，留一日随兴而行",
+        "route": "全天自由活动 · 以下三条散步路线可任选其一"
+      },
+      {
+        "number": "07",
+        "title": "告别大阪，带一段春光归家",
+        "route": "大阪 → 关西国际机场 → 国内"
+      }
+    ]
+  },
+  "notes": {
+    "title": "出发前须知",
+    "copy": "行程试排，实际安排以最终确认书为准。",
+    "items": [
+      {
+        "title": "花期",
+        "copy": "沿疏水的小径有些路段较窄，拍照时请为行人留出通道。花况与夜间亮灯以当季实际情况为准。"
+      },
+      {
+        "title": "列车",
+        "copy": "乘车前请确认会合地点，贵重物品随身携带。青松号为自由席，若调换车型则乘同线普通列车，班次不衔接时改乘专车。"
+      },
+      {
+        "title": "游船",
+        "copy": "舟屋仍是居民的家，请沿公共道路参观。缆车及游船视天气运营，游船停航时改为岸上游览。"
+      },
+      {
+        "title": "自由活动",
+        "copy": "今日没有团队用车，也不设集合时间。出门前请保存酒店地址与联系方式，交通、门票及午晚餐自理。"
+      }
+    ],
+    "photoDisclaimer": "本页配图展示日本春日风貌，花期及实际景观随天气而变。"
+  },
+  "overview": {
+    "title": "从京都花径，到伊根舟屋",
+    "copy": "沿着京都的樱花小径，穿过美山的茅葺屋，在天桥立看海，再到伊根湾听舟屋下的潮声。",
+    "route": "关西机场 → 京都 → 美山 → 宫津 → 伊根 → 大阪 → 关西机场",
+    "facts": [
+      {
+        "label": "DURATION",
+        "value": "7日6晚"
+      },
+      {
+        "label": "REGION",
+        "value": "京都·宫津·大阪"
+      },
+      {
+        "label": "STYLE",
+        "value": "春樱·铁道·舟屋"
+      },
+      {
+        "label": "PACE",
+        "value": "大阪一日自由行"
+      }
+    ]
+  },
+  "productCode": "AS-KANSAI-07",
+  "regionId": "kansai",
+  "schemaVersion": 2,
+  "seo": {
+    "title": "关西樱时 京都·天桥立·大阪",
+    "description": "沿着京都的樱花小径，穿过美山的茅葺屋，在天桥立看海，再到伊根湾听舟屋下的潮声。"
+  },
+  "stays": {
+    "title": "六晚，三处停留",
+    "copy": "京都两晚，宫津一晚，大阪三晚。",
+    "groups": [
+      {
+        "title": "京都",
+        "eyebrow": "KYOTO",
+        "hotels": [
+          "京都京汤元·鸠屋瑞凤阁"
+        ],
+        "copy": "第1至2晚"
+      },
+      {
+        "title": "宫津",
+        "eyebrow": "MIYAZU",
+        "hotels": [
+          "京都宫津美居 SPA 度假村"
+        ],
+        "copy": "第3晚 · 一泊二食"
+      },
+      {
+        "title": "大阪",
+        "eyebrow": "OSAKA",
+        "hotels": [
+          "大阪御堂筋皇家公园标志酒店"
+        ],
+        "copy": "第4至6晚"
+      }
+    ]
+  }
+}
